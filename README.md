@@ -33,3 +33,6 @@
 # Program Explanation 1 (Week 9)
 [Video](https://drive.google.com/file/d/12xMUFDketMxsuHSTic-WULL-VkReoypq/view?usp=sharing)
 
+# Program Explanation 1 (Week 10)
+[Video](https://drive.google.com/file/d/1us54LowrjCpZyVj2p5KoXWuJobwFeJOP/view?usp=sharing)
+
